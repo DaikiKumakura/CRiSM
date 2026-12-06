@@ -7,6 +7,7 @@ authors:
     given-names: Daiki
     orcid: "https://orcid.org/0000-0001-9859-0720"
 version: "0.1.9"
+doi: "10.5281/zenodo.24879634"
 repository-code: "https://github.com/DaikiKumakura/CRiSM"
 url: "https://daikikumakura.github.io/software/crism.html"
 license: MIT

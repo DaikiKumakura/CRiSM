@@ -1,5 +1,7 @@
 # CRiSM
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24879634.svg)](https://doi.org/10.5281/zenodo.24879634)
+
 **Concatenated Ribosomal Sequence Marker gene: a phylogenetic tree from
 genome FASTA files with one command, using concatenated marker genes.**
 
@@ -48,7 +50,7 @@ validated on real genomes (see [Validation and limitations](#validation-and-limi
 
 ## Citation
 
-Kumakura, D. (2024). *CRiSM: Concatenated Ribosomal Sequence Marker gene* [Software]. [GitHub repository](https://github.com/DaikiKumakura/CRiSM).
+Kumakura, D. (2024). *CRiSM: Concatenated Ribosomal Sequence Marker gene* [Software]. Zenodo. <https://doi.org/10.5281/zenodo.24879634>
 
 Citation metadata: [CITATION.cff](CITATION.cff).
 

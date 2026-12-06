@@ -115,7 +115,7 @@ their names.
 
 ## Citation
 
-Kumakura, D. (2024). *CRiSM: Concatenated Ribosomal Sequence Marker gene* [Software]. [GitHub repository](https://github.com/DaikiKumakura/CRiSM).
+Kumakura, D. (2024). *CRiSM: Concatenated Ribosomal Sequence Marker gene* [Software]. Zenodo. <https://doi.org/10.5281/zenodo.24879634>
 
 Citation metadata: [CITATION.cff](CITATION.cff).
 
